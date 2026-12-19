@@ -38,4 +38,3 @@
 | [QueryShield](https://github.com/Affiyanihs24/QueryShield) | SQL injection defense integrated into a web prototype | Web / SQL Security |
 | [AI-CCTV-Detection](https://github.com/Affiyanihs24/AI-CCTV-Detection) | Deep learning dangerous behaviour detection for school CCTV | Python / YOLOv8 / ReactJS |
 | [MANET-AODV-DSR-Simulation](https://github.com/Affiyanihs24/MANET-AODV-DSR-Simulation) | Performance comparison of AODV vs. DSR routing protocols | C++ / OMNeT++ / INET |
-| [CSA30203-ePortfolio](https://github.com/Affiyanihs24/CSA30203-ePortfolio) | Computer Network Security career exploration & development plan | HTML / CSS / GitHub Pages |
